@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #0a0a0f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+}
+
+.cm-editor {
+  height: 100% !important;
+  font-size: 13px !important;
+}
+
+.cm-editor .cm-scroller {
+  overflow: auto !important;
+}
+
+.cm-editor .cm-gutters {
+  background-color: #111118 !important;
+  border-right: 1px solid #1e1e2e !important;
+  color: #444 !important;
+}
+
+.cm-editor .cm-content {
+  padding: 8px 0 !important;
+}
+
+.cm-editor .cm-activeLine {
+  background-color: rgba(99, 102, 241, 0.05) !important;
+}
+
+.cm-editor .cm-activeLineGutter {
+  background-color: rgba(99, 102, 241, 0.08) !important;
+}
